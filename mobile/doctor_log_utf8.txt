@@ -1,0 +1,45 @@
+﻿[ΓêÜ] Flutter (Channel stable, 3.16.5, on Microsoft Windows [Version 10.0.26100.6584], locale en-US)
+    ΓÇó Flutter version 3.16.5 on channel stable at C:\src\flutter
+    ΓÇó Upstream repository https://github.com/flutter/flutter.git
+    ΓÇó Framework revision 78666c8dc5 (2 years ago), 2023-12-19 16:14:14 -0800
+    ΓÇó Engine revision 3f3e560236
+    ΓÇó Dart version 3.2.3
+    ΓÇó DevTools version 2.28.4
+
+[ΓêÜ] Windows Version (Installed version of Windows is version 10 or higher)
+
+[X] Android toolchain - develop for Android devices
+    X Unable to locate Android SDK.
+      Install Android Studio from: https://developer.android.com/studio/index.html
+      On first launch it will assist you in installing the Android SDK components.
+      (or visit https://flutter.dev/docs/get-started/install/windows#android-setup for detailed instructions).
+      If the Android SDK has been installed to a custom location, please use
+      `flutter config --android-sdk` to update to that location.
+
+
+[ΓêÜ] Chrome - develop for the web
+    ΓÇó Chrome at C:\Program Files\Google\Chrome\Application\chrome.exe
+
+[ΓêÜ] Visual Studio - develop Windows apps (Visual Studio Community 2026 18.1.0)
+    ΓÇó Visual Studio at C:\Program Files\Microsoft Visual Studio\18\Community
+    ΓÇó Visual Studio Community 2026 version 18.1.11304.174
+    ΓÇó Windows 10 SDK version 10.0.26100.0
+
+[!] Android Studio (not installed)
+    ΓÇó Android Studio not found; download from https://developer.android.com/studio/index.html
+      (or visit https://flutter.dev/docs/get-started/install/windows#android-setup for detailed instructions).
+
+[ΓêÜ] VS Code (version 1.106.3)
+    ΓÇó VS Code at C:\Users\ROG STRIX G17\AppData\Local\Programs\Microsoft VS Code
+    ΓÇó Flutter extension can be installed from:
+       https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter
+
+[ΓêÜ] Connected device (3 available)
+    ΓÇó Windows (desktop) ΓÇó windows ΓÇó windows-x64    ΓÇó Microsoft Windows [Version 10.0.26100.6584]
+    ΓÇó Chrome (web)      ΓÇó chrome  ΓÇó web-javascript ΓÇó Google Chrome 143.0.7499.41
+    ΓÇó Edge (web)        ΓÇó edge    ΓÇó web-javascript ΓÇó Microsoft Edge 143.0.3650.80
+
+[ΓêÜ] Network resources
+    ΓÇó All expected network resources are available.
+
+! Doctor found issues in 2 categories.
